@@ -13,7 +13,7 @@ public class Game {
         this.difficulty = difficulty;
         this.input = input;
         this.gameOver = false;
-        this.player = new Player(difficulty, input);
+        this.player = new HumanPlayer(difficulty, input);
         this.enemy = new AI(difficulty);
     }
 
@@ -41,9 +41,9 @@ public class Game {
         do {
             if (attacker == player) {
                 System.out.println("Enemy board:");
-                System.out.println(enemy.getGrid().toString(false));
+                System.out.println(enemy.getGrid().getBoardText(false)); // enemy ships hidden
                 System.out.println("Your board:");
-                System.out.println(player.getGrid().toString(true));
+                System.out.println(player.getGrid().getBoardText(true));  // your ships shown
             }
             Coordinate target = attacker.chooseAttack(defender.getGrid());
             hit = defender.receiveAttack(target);

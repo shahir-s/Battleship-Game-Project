@@ -105,7 +105,7 @@ public class BattleshipTests {
         }
         check("Repeat attack throws", threw);
 
-        String board = grid.toString(false);
+        String board = grid.getBoardText(false);
         check("Enemy view hides ships", !board.contains("S"));
         check("Board view shows hit and miss", board.contains("X") && board.contains("O"));
 

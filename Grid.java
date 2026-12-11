@@ -93,9 +93,9 @@ public class Grid {
 
     // Your own board (ships visible)
     @Override
-    public String toString() { return toString(true); }
+    public String toString() { return getBoardText(true); }
 
-    public String toString(boolean showShips) {
+    public String getBoardText(boolean showShips) {
         StringBuilder sb = new StringBuilder("   ");
         for (int c = 0; c < size; c++) {
             sb.append(String.format("%-3d", c + 1));

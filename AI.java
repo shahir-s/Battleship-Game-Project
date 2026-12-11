@@ -7,7 +7,7 @@ public class AI extends Player {
     private List<Coordinate> targetHits = new ArrayList<>(); // hits on ships not yet sunk
 
     public AI(Difficulty difficulty) {
-        super(difficulty, null);
+        super(difficulty);
     }
 
     @Override
